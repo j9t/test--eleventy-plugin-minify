@@ -1,6 +1,6 @@
 # eleventy-plugin-files-minifier
 
-> [!NOTE]  
+> [!NOTE]
 > This plugin is a continuation of [eleventy-plugin-files-minifier](https://github.com/benjaminrancourt/eleventy-plugin-files-minifier) by [Benjamin Rancourt](https://github.com/benjaminrancourt/). This repo was seemingly abandoned and left projects with an unresolvable npm vulnerability. All we've done is forked the repo, updated the dependencies, and maintained this repo going forward. All credit goes where it is due!
 
 This plugin allows you to automatically **minify** files when builting with **[Eleventy](https://www.11ty.dev/)**.
@@ -12,7 +12,7 @@ even if some of them maybe some bots.
 Under the hood, this plugin use the following plugins to minify code:
 
 - [pretty-data](https://www.npmjs.com/package/pretty-data): `css`, `json`, `xml` and `webmanifest`
-- [html-minifier-terser](https://www.npmjs.com/package/html-minifier-terser): `html` and `xsl`
+- [html-minifier-next](https://www.npmjs.com/package/html-minifier-next): `html` and `xsl`
 
 ## Installation
 
